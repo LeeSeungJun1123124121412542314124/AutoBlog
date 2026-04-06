@@ -82,6 +82,16 @@ export default function AdminPostsPage() {
                 <div style={{ display: "flex", gap: 8 }}>
                   <Link href={`/posts/${post.slug}`} style={{ padding: "6px 14px", fontSize: 12, color: "#666", border: "1px solid #e0e0e0", borderRadius: 6, textDecoration: "none" }}>보기</Link>
                   <Link href={`/admin/posts/${encodeURIComponent(post.slug)}/edit`} style={{ padding: "6px 14px", fontSize: 12, color: "#2563eb", border: "1px solid #bfdbfe", borderRadius: 6, textDecoration: "none", background: "#eff6ff" }}>수정</Link>
+                  <a
+                    href={`/api/crosspost?slug=${encodeURIComponent(post.slug)}&platform=naver`}
+                    download
+                    style={{ padding: "6px 14px", fontSize: 12, color: "#16a34a", border: "1px solid #bbf7d0", borderRadius: 6, textDecoration: "none", background: "#f0fdf4" }}
+                  >네이버</a>
+                  <a
+                    href={`/api/crosspost?slug=${encodeURIComponent(post.slug)}&platform=tistory`}
+                    download
+                    style={{ padding: "6px 14px", fontSize: 12, color: "#9333ea", border: "1px solid #e9d5ff", borderRadius: 6, textDecoration: "none", background: "#faf5ff" }}
+                  >티스토리</a>
                   <button
                     onClick={() => handleDelete(post.slug, post.title)}
                     disabled={deleting === post.slug}
