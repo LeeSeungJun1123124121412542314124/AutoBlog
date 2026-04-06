@@ -14,7 +14,7 @@ RUN npm run build
 FROM node:22-slim AS runner
 WORKDIR /app/frontend
 
-# Python 3 설치 (wp-auto-blog 실행에 필요)
+# Python 3 + 빌드 도구 설치
 RUN apt-get update && apt-get install -y --no-install-recommends \
     python3 \
     python3-pip \
@@ -25,9 +25,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libssl-dev \
     && rm -rf /var/lib/apt/lists/*
 
-# Python 패키지 설치
+# Python 가상환경 생성 후 패키지 설치 (--break-system-packages 대신 venv 사용)
 COPY wp-auto-blog/requirements.txt /tmp/requirements.txt
-RUN pip3 install --no-cache-dir --break-system-packages -r /tmp/requirements.txt
+RUN python3 -m venv /app/venv && \
+    /app/venv/bin/pip install --no-cache-dir --upgrade pip && \
+    /app/venv/bin/pip install --no-cache-dir -r /tmp/requirements.txt
+
+# venv의 python/pip을 기본 경로로 설정
+ENV PATH="/app/venv/bin:$PATH"
 
 # wp-auto-blog 복사 (frontend의 ../wp-auto-blog 경로로 참조됨)
 COPY wp-auto-blog/ /app/wp-auto-blog/
