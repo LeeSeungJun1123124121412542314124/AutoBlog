@@ -2,6 +2,8 @@ import TopBar from "@/components/admin/TopBar";
 import { getAllPosts } from "@/lib/posts";
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
+
 export default function AdminDashboard() {
   const posts = getAllPosts();
   const tagCount = new Set(posts.flatMap((p) => p.tags)).size;
