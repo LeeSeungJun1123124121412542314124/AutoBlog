@@ -40,7 +40,6 @@ COPY wp-auto-blog/ /app/wp-auto-blog/
 # Next.js standalone 빌드 결과 복사
 COPY --from=builder /app/frontend/.next/standalone ./
 COPY --from=builder /app/frontend/.next/static ./.next/static
-COPY --from=builder /app/frontend/public ./public
 
 # content 디렉토리 생성 (Railway 영구 볼륨 마운트 포인트)
 RUN mkdir -p /app/frontend/content
