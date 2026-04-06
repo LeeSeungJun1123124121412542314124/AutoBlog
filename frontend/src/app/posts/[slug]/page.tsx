@@ -15,7 +15,8 @@ export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
 }
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const _siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const BASE_URL = _siteUrl.startsWith("http") ? _siteUrl : `https://${_siteUrl}`;
 
 export async function generateMetadata({
   params,
