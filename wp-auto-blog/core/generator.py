@@ -174,8 +174,8 @@ def generate_post(
     temperature = round(0.3 + (max(0.0, min(1.0, creativity)) * 0.7), 2)
 
     # conciseness → 목표 최대 길이 (재생성 안전장치 min_length는 1000 고정)
-    min_length = 1000
-    target_max = int(1500 + conciseness * 1000)  # 0.1→1600, 0.5→2000, 1.0→2500
+    min_length = 1500
+    target_max = int(2000 + conciseness * 1500)  # 0.1→2150, 0.5→2750, 1.0→3500
 
     client = Anthropic(api_key=api_key)
 
