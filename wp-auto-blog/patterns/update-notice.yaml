@@ -1,0 +1,56 @@
+name: "update-notice"
+display_name: "업데이트 공지"
+description: "프로그램 업데이트 내역과 새 기능을 알리는 글"
+version: "1.0"
+status: "active"
+created_at: "2026-03-30"
+source: "manual"
+
+matching:
+  tags: ["업데이트", "패치", "변경", "새기능", "버전", "릴리즈"]
+  keywords: ["업데이트", "변경", "추가", "개선", "수정", "버전", "패치"]
+  priority: 5
+
+structure:
+  sections:
+    - name: "업데이트 요약"
+      description: "이번 업데이트의 핵심을 한두 줄로 요약"
+      target_length: "100-200자"
+      required: true
+      markers: ["##"]
+    - name: "새로운 기능"
+      description: "추가된 기능을 리스트로 설명"
+      target_length: "300-500자"
+      required: true
+      markers: ["##"]
+    - name: "개선 사항"
+      description: "버그 수정, 성능 향상 등 개선 내역"
+      target_length: "200-400자"
+      required: false
+      markers: ["##"]
+    - name: "업데이트 방법"
+      description: "업데이트 적용 방법 안내"
+      target_length: "100-200자"
+      required: true
+      markers: ["##"]
+
+tone:
+  style: "casual"
+  formality: 0.2
+  emoji_usage: "minimal"
+  person: "1st"
+
+length:
+  min_chars: 800
+  max_chars: 1500
+  target_chars: 1200
+
+prompt_additions:
+  - "변경 사항을 리스트 형태로 정리하세요"
+  - "개발자 시점에서 '이런 이유로 바꿨습니다' 설명 포함"
+  - "간결하고 빠르게 읽을 수 있게 작성하세요"
+
+keyword_guide:
+  must_include: []
+  recommended: []
+  avoid: []

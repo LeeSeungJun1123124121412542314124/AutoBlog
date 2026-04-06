@@ -1,0 +1,61 @@
+name: "tutorial"
+display_name: "튜토리얼 (단계별 가이드)"
+description: "소프트웨어 사용법을 단계별로 안내하는 글"
+version: "1.0"
+status: "active"
+created_at: "2026-03-30"
+source: "manual"
+
+matching:
+  tags: ["how-to", "tutorial", "가이드", "사용법", "방법"]
+  keywords: ["방법", "단계", "설치", "설정", "사용", "따라하기"]
+  priority: 1
+
+structure:
+  sections:
+    - name: "도입"
+      description: "이 프로그램이 해결하는 문제를 공감 가능하게 설명"
+      target_length: "200-300자"
+      required: true
+      markers: ["##"]
+    - name: "주요 기능 소개"
+      description: "핵심 기능 3-5개를 간결하게 나열"
+      target_length: "300-500자"
+      required: true
+      markers: ["##"]
+    - name: "사용 방법"
+      description: "단계별 가이드 (1, 2, 3... 번호 매기기)"
+      target_length: "500-800자"
+      required: true
+      markers: ["##"]
+    - name: "실제 사용 예시"
+      description: "구체적인 사용 시나리오 1개"
+      target_length: "200-300자"
+      required: false
+      markers: ["##"]
+    - name: "마무리"
+      description: "요약 + 다운로드/시작 방법 안내"
+      target_length: "100-200자"
+      required: true
+      markers: ["##"]
+
+tone:
+  style: "friendly"
+  formality: 0.3
+  emoji_usage: "moderate"
+  person: "2nd"
+
+length:
+  min_chars: 1500
+  max_chars: 2200
+  target_chars: 1800
+
+prompt_additions:
+  - "번호를 매긴 단계별 가이드를 반드시 포함하세요"
+  - "전문 용어 사용 시 괄호 안에 쉬운 설명을 추가하세요"
+  - "마지막에 '시작하기' 또는 '다운로드' CTA를 포함하세요"
+
+keyword_guide:
+  must_include: []
+  recommended: []
+  avoid: []

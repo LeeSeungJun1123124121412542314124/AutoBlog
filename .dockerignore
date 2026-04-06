@@ -1,0 +1,32 @@
+# Node.js
+frontend/node_modules/
+frontend/.next/
+
+# 환경변수 (Railway에서 직접 설정)
+frontend/.env
+frontend/.env.local
+wp-auto-blog/.env
+
+# 콘텐츠 (Railway 볼륨으로 관리)
+frontend/content/
+
+# Python 캐시
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+wp-auto-blog/.venv/
+wp-auto-blog/venv/
+
+# 런타임 생성 파일
+wp-auto-blog/logs/
+wp-auto-blog/output/
+wp-auto-blog/temp/
+wp-auto-blog/data/
+
+# Git
+.git/
+.gitignore
+
+# 문서/기타
+docs/
+*.md

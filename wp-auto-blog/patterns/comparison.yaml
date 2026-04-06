@@ -1,0 +1,61 @@
+name: "comparison"
+display_name: "비교 리뷰"
+description: "유사한 프로그램/도구를 비교 분석하는 글"
+version: "1.0"
+status: "active"
+created_at: "2026-03-30"
+source: "manual"
+
+matching:
+  tags: ["비교", "리뷰", "대안", "vs", "추천", "순위"]
+  keywords: ["비교", "차이", "어떤", "추천", "좋은", "최고", "대안", "vs"]
+  priority: 3
+
+structure:
+  sections:
+    - name: "배경"
+      description: "왜 이런 종류의 프로그램이 필요한지 설명"
+      target_length: "200-300자"
+      required: true
+      markers: ["##"]
+    - name: "비교 대상 소개"
+      description: "비교할 프로그램 2-3개를 간략히 소개"
+      target_length: "300-400자"
+      required: true
+      markers: ["##"]
+    - name: "항목별 비교"
+      description: "기능, 편의성, 가격 등 항목별로 비교"
+      target_length: "500-800자"
+      required: true
+      markers: ["##"]
+    - name: "추천"
+      description: "상황별 추천 (이럴 땐 A, 저럴 땐 B)"
+      target_length: "200-300자"
+      required: true
+      markers: ["##"]
+    - name: "결론"
+      description: "종합 정리와 최종 추천"
+      target_length: "100-200자"
+      required: true
+      markers: ["##"]
+
+tone:
+  style: "professional"
+  formality: 0.5
+  emoji_usage: "none"
+  person: "3rd"
+
+length:
+  min_chars: 1800
+  max_chars: 2500
+  target_chars: 2000
+
+prompt_additions:
+  - "객관적인 시점에서 장단점을 균형 있게 서술하세요"
+  - "비교표나 리스트를 활용하세요"
+  - "상황별 추천으로 독자가 선택하기 쉽게 하세요"
+
+keyword_guide:
+  must_include: []
+  recommended: []
+  avoid: []

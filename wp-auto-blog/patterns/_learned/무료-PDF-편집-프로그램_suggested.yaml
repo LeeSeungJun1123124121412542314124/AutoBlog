@@ -1,0 +1,45 @@
+name: 무료-PDF-편집-프로그램
+display_name: 무료 PDF 편집 프로그램 트렌드 패턴
+description: '''무료 PDF 편집 프로그램'' 주제 트렌드 분석 기반 자동 생성 패턴'
+version: '1.0'
+status: suggested
+created_at: '2026-03-30'
+source: trend
+matching:
+  tags: []
+  keywords: []
+  priority: 10
+structure:
+  sections:
+  - name: 도입
+    description: 트렌드 분석에서 발견된 '도입' 섹션
+    target_length: 200-400자
+    required: true
+    markers:
+    - '##'
+  - name: 본론
+    description: 트렌드 분석에서 발견된 '본론' 섹션
+    target_length: 200-400자
+    required: true
+    markers:
+    - '##'
+  - name: 결론
+    description: 트렌드 분석에서 발견된 '결론' 섹션
+    target_length: 200-400자
+    required: true
+    markers:
+    - '##'
+tone:
+  style: friendly
+  formality: 0.5
+  emoji_usage: none
+  person: 2nd
+length:
+  min_chars: 2053
+  max_chars: 2853
+  target_chars: 2453
+prompt_additions: []
+keyword_guide:
+  must_include: []
+  recommended: []
+  avoid: []

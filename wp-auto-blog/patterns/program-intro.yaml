@@ -1,0 +1,61 @@
+name: "program-intro"
+display_name: "프로그램 소개"
+description: "새로운 프로그램을 처음 소개하는 글"
+version: "1.0"
+status: "active"
+created_at: "2026-03-30"
+source: "manual"
+
+matching:
+  tags: ["소개", "프로그램", "앱", "도구", "신규", "출시"]
+  keywords: ["프로그램", "소프트웨어", "앱", "도구", "소개", "만들었", "개발"]
+  priority: 2
+
+structure:
+  sections:
+    - name: "문제 제기"
+      description: "일상에서 겪는 불편함이나 문제 상황을 공감되게 묘사"
+      target_length: "200-300자"
+      required: true
+      markers: ["##"]
+    - name: "해결책 소개"
+      description: "이 프로그램이 해결하는 방법을 한 줄로 설명 후 상세 설명"
+      target_length: "200-400자"
+      required: true
+      markers: ["##"]
+    - name: "핵심 기능"
+      description: "핵심 기능 3-5개를 리스트로 정리"
+      target_length: "300-500자"
+      required: true
+      markers: ["##"]
+    - name: "개발 이야기"
+      description: "만들게 된 계기, 시행착오, 개선 과정"
+      target_length: "300-500자"
+      required: true
+      markers: ["##"]
+    - name: "시작하기"
+      description: "다운로드 방법이나 사용 시작 안내"
+      target_length: "100-200자"
+      required: true
+      markers: ["##"]
+
+tone:
+  style: "enthusiastic"
+  formality: 0.3
+  emoji_usage: "moderate"
+  person: "1st"
+
+length:
+  min_chars: 1500
+  max_chars: 2200
+  target_chars: 1800
+
+prompt_additions:
+  - "개발자의 시점에서 만들게 된 동기를 포함하세요"
+  - "기술 용어 대신 '이렇게 하면 됩니다' 식으로 쉽게 표현"
+  - "흥미를 끌 수 있는 도입부로 시작하세요"
+
+keyword_guide:
+  must_include: []
+  recommended: []
+  avoid: []

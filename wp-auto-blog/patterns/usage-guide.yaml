@@ -1,0 +1,66 @@
+name: "usage-guide"
+display_name: "사용 가이드"
+description: "프로그램의 상세한 사용법을 안내하는 글"
+version: "1.0"
+status: "active"
+created_at: "2026-03-30"
+source: "manual"
+
+matching:
+  tags: ["사용법", "가이드", "매뉴얼", "설명서", "활용법"]
+  keywords: ["사용", "활용", "설정", "옵션", "기능", "매뉴얼", "가이드"]
+  priority: 4
+
+structure:
+  sections:
+    - name: "준비"
+      description: "시작 전 필요한 환경/요구사항 안내"
+      target_length: "150-250자"
+      required: true
+      markers: ["##"]
+    - name: "설치"
+      description: "프로그램 설치/다운로드 방법"
+      target_length: "200-300자"
+      required: true
+      markers: ["##"]
+    - name: "기본 설정"
+      description: "처음 실행 후 해야 할 설정 안내"
+      target_length: "200-400자"
+      required: true
+      markers: ["##"]
+    - name: "주요 사용법"
+      description: "핵심 기능별 상세 사용 방법"
+      target_length: "500-800자"
+      required: true
+      markers: ["##"]
+    - name: "자주 묻는 질문"
+      description: "FAQ 형식으로 흔한 질문/문제 해결"
+      target_length: "200-400자"
+      required: false
+      markers: ["##"]
+    - name: "팁과 주의사항"
+      description: "알아두면 좋은 팁과 주의할 점"
+      target_length: "150-250자"
+      required: true
+      markers: ["##"]
+
+tone:
+  style: "friendly"
+  formality: 0.4
+  emoji_usage: "moderate"
+  person: "2nd"
+
+length:
+  min_chars: 1800
+  max_chars: 2500
+  target_chars: 2000
+
+prompt_additions:
+  - "각 단계에 번호를 매기고 구체적으로 설명하세요"
+  - "FAQ 섹션에서 실제 사용자가 겪을 문제를 다루세요"
+  - "'~하세요' 형태의 2인칭 안내 말투를 사용하세요"
+
+keyword_guide:
+  must_include: []
+  recommended: []
+  avoid: []

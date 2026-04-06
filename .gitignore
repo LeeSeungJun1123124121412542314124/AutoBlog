@@ -1,0 +1,31 @@
+# 환경변수 (API 키, 비밀번호 포함 - 절대 커밋 금지)
+frontend/.env
+frontend/.env.local
+wp-auto-blog/.env
+
+# 콘텐츠 (Railway 볼륨으로 관리, settings.json에 API 키 포함)
+frontend/content/
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+
+# Python
+wp-auto-blog/__pycache__/
+wp-auto-blog/**/*.pyc
+wp-auto-blog/.venv/
+wp-auto-blog/venv/
+wp-auto-blog/logs/
+wp-auto-blog/output/
+wp-auto-blog/temp/
+wp-auto-blog/data/
+
+# 로컬 도구 (Claude Code, bkit 런타임)
+.claude/
+.bkit/runtime/
+.bkit/snapshots/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
